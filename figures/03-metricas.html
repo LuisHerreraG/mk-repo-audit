@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { margin:0 }
+html,body { margin:0; width:741px; height:741px; background:#0b0f14; }
+body { font-family:'SF Mono', ui-monospace, Menlo, monospace; color:#c9d1d9; box-sizing:border-box; padding:44px 42px; zoom:1.62; }
+.kicker { font-size:14px; letter-spacing:.22em; text-transform:uppercase; color:#8b949e; }
+h1 { font-size:34px; line-height:1.16; margin:14px 0 6px; color:#f0f6fc; font-weight:600; letter-spacing:-.012em; }
+.sub { font-size:15px; color:#8b949e; margin-bottom:24px; line-height:1.45; }
+.row { display:flex; align-items:center; gap:14px; margin-bottom:14px; }
+.lab { width:250px; font-size:15px; color:#c9d1d9; }
+.track { flex:1; height:34px; background:#11161d; border:1px solid #21262d; border-radius:7px; overflow:hidden; }
+.fill { height:100%; background:#1f2a44; }
+.fill.red { background:#2b1214; border-right:2px solid #f85149; }
+.fill.green { background:#0f2417; border-right:2px solid #2ea043; }
+.num { width:92px; white-space:nowrap; text-align:right; font-size:19px; color:#e6edf3; font-variant-numeric:tabular-nums; }
+.num.red { color:#ff7b72; } .num.green { color:#7ee787; }
+hr { border:0; border-top:1px solid #21262d; margin:20px 0 18px; }
+.big { display:flex; gap:12px; }
+.card { flex:1; background:#11161d; border:1px solid #2d333b; border-radius:12px; padding:14px 16px; }
+.card .n { font-size:34px; color:#f0f6fc; }
+.card .t { font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; color:#8b949e; margin-top:4px; }
+</style></head><body>
+<div class="kicker">metrics · mk-repo-audit</div>
+<h1>Half of my public GitHub<br>says nothing in 300 bytes</h1>
+<div class="sub">16 public, non-fork, non-empty repos of @LuisHerreraG · 2026-12-28 · 39 repos total, 3 forks, 1 empty.</div>
+
+<div class="row"><div class="lab">README under 300 bytes</div><div class="track"><div class="fill red" style="width:50%"></div></div><div class="num red">8 / 16</div></div>
+<div class="row"><div class="lab">no license</div><div class="track"><div class="fill red" style="width:68.75%"></div></div><div class="num red">11 / 16</div></div>
+<div class="row"><div class="lab">no push in 365 days</div><div class="track"><div class="fill red" style="width:62.5%"></div></div><div class="num red">10 / 16</div></div>
+<div class="row"><div class="lab">no description</div><div class="track"><div class="fill red" style="width:12.5%"></div></div><div class="num red">2 / 16</div></div>
+<hr>
+<div class="row"><div class="lab">README ≥ 300 B + license</div><div class="track"><div class="fill green" style="width:31.25%"></div></div><div class="num green">5 / 16</div></div>
+
+<div class="big">
+  <div class="card"><div class="n">20</div><div class="t">public repos</div></div>
+  <div class="card"><div class="n">3</div><div class="t">are forks (not his)</div></div>
+  <div class="card"><div class="n">1</div><div class="t">is empty</div></div>
+  <div class="card"><div class="n">16</div><div class="t">audited</div></div>
+</div>
+</body></html>

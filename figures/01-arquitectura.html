@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { margin:0 }
+html,body { margin:0; width:759px; height:759px; background:#0b0f14; }
+body { font-family:'SF Mono', ui-monospace, Menlo, monospace; color:#c9d1d9; box-sizing:border-box; padding:42px 40px; zoom:1.58; }
+.kicker { font-size:14px; letter-spacing:.22em; text-transform:uppercase; color:#8b949e; }
+h1 { font-size:34px; line-height:1.16; margin:14px 0 8px; color:#f0f6fc; font-weight:600; letter-spacing:-.012em; }
+.sub { font-size:15px; color:#8b949e; margin-bottom:26px; line-height:1.45; }
+.row { display:flex; gap:12px; margin-bottom:12px; }
+.box { background:#0d1117; border:1px solid #21262d; border-radius:12px; padding:16px 18px; flex:1; }
+.box .t { font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; color:#6e7681; margin-bottom:8px; }
+.box .v { font-size:17px; color:#e6edf3; line-height:1.35; }
+code { color:#79c0ff; font-size:16px; }
+.arrow { text-align:center; color:#30363d; font-size:22px; margin:4px 0 8px; letter-spacing:6px; }
+.verdict { background:#11161d; border:1px solid #2d333b; border-radius:12px; padding:14px 18px; display:flex; align-items:center; gap:14px; margin:16px 0 12px; font-size:15px; }
+.pill { border-radius:999px; padding:6px 14px; font-size:14px; white-space:nowrap; }
+.pill.b { background:#12233b; border:1px solid #1f6feb; color:#79c0ff; }
+.pill.g { background:#0f2417; border:1px solid #2ea043; color:#7ee787; }
+.pill.r { background:#2b1214; border:1px solid #f85149; color:#ff7b72; }
+.note { border:1px dashed #2a3340; border-radius:10px; padding:13px 15px; font-size:14px; color:#8b949e; line-height:1.45; }
+.note b { color:#e6edf3; }
+</style></head><body>
+<div class="kicker">arquitectura · mk-repo-audit</div>
+<h1>What a stranger sees<br>before opening the code</h1>
+<div class="sub">gh repo list → one API call per repo → four fields and a count.</div>
+
+<div class="row">
+  <div class="box"><div class="t">1 · list</div><div class="v"><code>gh repo list --json</code><br>name, fork, archived, empty, description, license, pushedAt, visibility</div></div>
+  <div class="box"><div class="t">2 · filter</div><div class="v">PUBLIC · not a fork<br>not archived · not empty</div></div>
+</div>
+<div class="arrow">▼</div>
+<div class="row">
+  <div class="box"><div class="t">3 · readme</div><div class="v"><code>gh api repos/…/readme</code> → <code>.size</code> in bytes (404 = none, any name or case)</div></div>
+  <div class="box"><div class="t">4 · summary</div><div class="v">a table row per repo<br>and the count out of <code>16</code></div></div>
+</div>
+
+<div class="verdict">
+  <span>39 repos →</span><span class="pill b">20 public</span><span>→</span>
+  <span class="pill r">3 forks · 1 empty</span><span>→</span><span class="pill g">16 audited</span>
+</div>
+<div class="note"><b>One credential: the gh CLI.</b> The script stores nothing and gates nothing — the audit reports, the reader decides.
+<b>Fork, archived and empty are counted, never audited:</b> a fork is somebody else's work.</div>
+</body></html>

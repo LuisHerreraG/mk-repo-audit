@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { margin:0 }
+html,body { margin:0; width:984px; height:984px; background:#0b0f14; }
+body { font-family:'SF Mono', ui-monospace, Menlo, monospace; color:#c9d1d9; box-sizing:border-box; padding:34px 36px; zoom:1.22; }
+.kicker { font-size:14px; letter-spacing:.22em; text-transform:uppercase; color:#8b949e; }
+h1 { font-size:31px; line-height:1.18; margin:12px 0 4px; color:#f0f6fc; font-weight:600; letter-spacing:-.01em; }
+.sub { font-size:15px; color:#8b949e; margin-bottom:16px; line-height:1.4; }
+.pane { background:#0d1117; border:1px solid #21262d; border-radius:12px; padding:14px 18px; }
+pre { margin:0; font-size:17px; line-height:1.42; white-space:pre-wrap; word-break:break-word; }
+.r { color:#ff7b72; } .g { color:#7ee787; } .y { color:#e3b341; }
+.bar { display:flex; gap:9px; align-items:center; margin-bottom:10px; }
+.dot { width:11px; height:11px; border-radius:50%; background:#30363d; }
+.dot.a { background:#ff5f57 } .dot.b { background:#febc2e } .dot.c { background:#28c840 }
+.big { display:flex; gap:10px; margin-top:14px; }
+.big .c { flex:1; background:#11161d; border:1px solid #2d333b; border-radius:10px; padding:10px 12px; }
+.big .n { font-size:22px; color:#f0f6fc; }
+.big .t { font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:#8b949e; margin-top:3px; }
+.tag { margin-left:auto; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#6e7681; }
+</style></head><body>
+<div class="kicker">real capture · mk-repo-audit · audit.py --user LuisHerreraG</div>
+<h1>Sixteen repos, four fields, one afternoon</h1>
+<div class="sub">Real stdout of <code>python3 audit.py --user LuisHerreraG</code> on 2026-12-28, saved as feed/captures/2026-12-28-repo-audit.txt.</div>
+<div class="pane"><div class="bar"><span class="dot a"></span><span class="dot b"></span><span class="dot c"></span><span class="tag">stdout · results-2026-12-28.txt</span></div>
+<pre>repos: 39 · public: 20 · forks: 3 · empty: 1 · audited: 16
+
+repo                           description    readme  license  pushed
+------------------------------------------------------------------------
+mk-reasoning-budget                    yes    2768 B      mit  2026-12-24
+mk-feed                                yes    9983 B      mit  2026-10-29
+mk-rag-lab                             yes    9651 B      mit  2026-10-28
+mk-multi-agents-solutions              yes    3056 B      mit  2026-04-26
+mk-manteca                             yes    2146 B      mit  2026-04-23
+qwen-qlora-test                        yes       0 B       <span class="r">NO</span>  2026-01-31
+project-maps                            <span class="r">NO</span>    1474 B       <span class="r">NO</span>  2025-12-24
+nvim-config-luis-herrera                <span class="r">NO</span>     199 B       <span class="r">NO</span>  2025-08-16
+easy_bert_mlx                          yes     923 B       <span class="r">NO</span>  2025-06-19
+LuisHerreraG                           yes      38 B       <span class="r">NO</span>  2025-06-19
+cuda-nbody-algorithm                   yes      70 B       <span class="r">NO</span>  2025-02-02
+cuda-optimization-of-saxpy             yes     212 B       <span class="r">NO</span>  2025-02-02
+cuda-matrix-multiply-2d                yes      90 B       <span class="r">NO</span>  2025-02-01
+cuda-vector-addition                   yes      78 B       <span class="r">NO</span>  2025-02-01
+markdown-editor                        yes     250 B       <span class="r">NO</span>  2025-01-14
+DissolutionFrenzy                      yes    1358 B       <span class="r">NO</span>  2024-11-01
+
+<span class="y">no description: 2/16 · no README: 0/16 · README under 300 B: 8/16 · no license: 11/16 · no push in 365 days: 10/16</span></pre></div>
+<div class="big">
+  <div class="c"><div class="n">16</div><div class="t">audited</div></div>
+  <div class="c"><div class="n">8</div><div class="t">README &lt; 300 B</div></div>
+  <div class="c"><div class="n">11</div><div class="t">no license</div></div>
+  <div class="c"><div class="n">10</div><div class="t">stale 365 d</div></div>
+</div>
+</body></html>
