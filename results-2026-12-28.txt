@@ -1,0 +1,22 @@
+repos: 39 · public: 20 · forks: 3 · empty: 1 · audited: 16
+
+repo                           description    readme  license  pushed
+------------------------------------------------------------------------
+mk-reasoning-budget                    yes    2768 B      mit  2026-12-24
+mk-feed                                yes    9983 B      mit  2026-10-29
+mk-rag-lab                             yes    9651 B      mit  2026-10-28
+mk-multi-agents-solutions              yes    3056 B      mit  2026-04-26
+mk-manteca                             yes    2146 B      mit  2026-04-23
+qwen-qlora-test                        yes       0 B       NO  2026-01-31
+project-maps                            NO    1474 B       NO  2025-12-24
+nvim-config-luis-herrera                NO     199 B       NO  2025-08-16
+easy_bert_mlx                          yes     923 B       NO  2025-06-19
+LuisHerreraG                           yes      38 B       NO  2025-06-19
+cuda-nbody-algorithm                   yes      70 B       NO  2025-02-02
+cuda-optimization-of-saxpy             yes     212 B       NO  2025-02-02
+cuda-matrix-multiply-2d                yes      90 B       NO  2025-02-01
+cuda-vector-addition                   yes      78 B       NO  2025-02-01
+markdown-editor                        yes     250 B       NO  2025-01-14
+DissolutionFrenzy                      yes    1358 B       NO  2024-11-01
+
+no description: 2/16 · no README: 0/16 · README under 300 B: 8/16 · no license: 11/16 · no push in 365 days: 10/16
