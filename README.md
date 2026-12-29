@@ -19,7 +19,9 @@ The only credential is the GitHub CLI (`gh`), already logged in.
 | no license | **11** |
 | no push in 365 days | **10** |
 
-Raw output: [`results-2026-12-28.txt`](results-2026-12-28.txt).
+Raw output: [`results-2026-12-28.txt`](results-2026-12-28.txt). The run happened before this
+repo existed, so it audits 16; run now it audits 17 (this one has description, README and
+license).
 
 ```
 mk-reasoning-budget    yes    2768 B   mit  2026-12-24
